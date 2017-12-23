@@ -49,7 +49,8 @@ instance of BlockedHashMap will land in PassiveBlockingHashMap.
 - Scenario 7: Single Producer & Single Consumer –shut down & other operations
 - Scenario 8: Multiple producers & multiple consumers
 
-All test cases can be found in the spreadsheet attached here
+All test cases can be found in the spreadsheet attached <a href="https://docs.google.com/spreadsheets/d/1ka62aFjnkFLfovXzvYipmF9rKbWS0k0hqvsN0u3P70A/edit#gid=2143733835" target="_blank">here.</a>
+
 
 
 ### 5. Future Enhancements <a name="future"></a>
@@ -117,10 +118,13 @@ Examine| get(k)  |N.A       |N.A
 - All methods in the map interface need not be supported. However, methods that are essential
     in a producer-consumer environment should be supported. In general, any method in Map
     interface that can be supported unambiguously without introducing additional complexities
-    shall be supported. For detailed list of methods that are supported, **pleaserefer to javadoc**
+    shall be supported. For detailed list of methods that are supported, **pleaserefer to <a href="http://blockingmapforj.sourceforge.net/" target="_blank">javadoc</a>
+**
 - Null keys & values should not be accepted since null is used a special maker.Blocking map
     should throw a NullPointerException when an attempt is made to put a null key or value.
 - A logical shutdown operation should be supported. On shutdown, all blocked consumers should
     be notified (to prevent the consumers from waiting for-ever).
 - Any operation on a map that has been shut-down will throw an exception indicating the
     shutdown.
+
+  
