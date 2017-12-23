@@ -118,8 +118,7 @@ Examine| get(k)  |N.A       |N.A
 - All methods in the map interface need not be supported. However, methods that are essential
     in a producer-consumer environment should be supported. In general, any method in Map
     interface that can be supported unambiguously without introducing additional complexities
-    shall be supported. For detailed list of methods that are supported, **pleaserefer to <a href="http://blockingmapforj.sourceforge.net/" target="_blank">javadoc</a>
-**
+    shall be supported. For detailed list of methods that are supported, **pleaserefer to <a href="http://blockingmapforj.sourceforge.net/" target="_blank">javadoc</a>**
 - Null keys & values should not be accepted since null is used a special maker.Blocking map
     should throw a NullPointerException when an attempt is made to put a null key or value.
 - A logical shutdown operation should be supported. On shutdown, all blocked consumers should
