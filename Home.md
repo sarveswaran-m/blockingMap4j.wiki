@@ -27,7 +27,7 @@ instance of BlockedHashMap will land in PassiveBlockingHashMap.
 > **Note:**
 > - Refer to [Semantics of BlockingMap](#semantics) to understand the contract offered by BlockingMap
 
-### 4. Testing times for BlockingMap <a name="Tests"></a>
+### 4. Testing times for BlockingMap <a name="test"></a>
 
 #### 4.1 Test Strategy
 - Idea is to first test the semantics of blocking map and then check its consistency by gradually
