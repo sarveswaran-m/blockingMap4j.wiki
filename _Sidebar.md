@@ -4,4 +4,4 @@
 * [Testing](#test)
 * [Future Enhancements?](#future)
 * [Semantics of BlockingMap](#semantics)
-* [API Doc](http://blockingmapforj.sourceforge.net/)
+* <a href="http://blockingmapforj.sourceforge.net/" target="_blank">API Doc</a>
