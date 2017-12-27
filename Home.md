@@ -1,10 +1,9 @@
 # Welcome to the blockingMap4j wiki!
 
-
 ### 1. What is it? <a name="what"></a>
-Blocking map acts as a key-based synchronizer between producers and consumers in concurrent environment. It is a Map that additionally supports operations that wait for a key to be available when retrieving an element. There can be multiple producers populating & multiple consumers consuming from the same blocking map. BlockingMap is **thread-safe & highly-concurrent**.
-> **Note:**
-> - For now, only unbound map implementation supported
+Blocking map acts as a key-based synchronizer between producers and consumers in concurrent environment. It is a Map that additionally supports operations that wait for a key to be available when retrieving an element. There can be multiple producers populating & multiple consumers consuming from the same blocking map. BlockingMap is **thread-safe & highly-concurrent**. For now, only unbound map implementation supported
+
+> **Tip:** Project old home @ [https://sourceforge.net/projects/blockingmapforj/](https://sourceforge.net/projects/blockingmapforj/)
 
 ### 2. Why blockingMap4j? <a name="why"></a>
 In any concurrent environment with one or more producer(s) & consumer(s), synchronizer between the producers & consumers is required. A *Queue* is typically used as synchronizer. Java has many queue based synchronizers. The **BlockingQueue** interface with multiple implementations like *ArrayBlockingQueue, DelayQueue* etc are examples of queue based synchronizers in Java. 
